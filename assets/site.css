@@ -207,3 +207,14 @@ footer { border-top: 2px solid var(--obsidian-2); margin-top: 40px; }
 .sub-msg.ok { color: var(--good); }
 .sub-msg.bad { color: #ff8fa3; }
 @media (max-width: 720px) { .submit-form { grid-template-columns: 1fr; } .sub-msg { display: block; margin: 12px 0 0; } }
+
+/* ---------- readable IPs, ports and codes ----------
+   The pixel font makes 8, B and 3 look the same, so people couldn't read the
+   Bedrock port (25393) or the Discord invite code. Anything people have to type
+   uses the normal font. Headings and buttons keep the pixel look. */
+code, .port, .ip, .invite-plain code, .how code {
+  font-family: "Sora", system-ui, sans-serif !important;
+  font-weight: 700;
+  letter-spacing: .02em;
+  font-variant-numeric: lining-nums tabular-nums;
+}
