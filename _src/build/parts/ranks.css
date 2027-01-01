@@ -1,0 +1,12 @@
+<style>
+  .ranks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .rank { --c: #b98cff; display: flex; flex-direction: column; padding: 22px 20px; background: var(--obsidian-2); border-top: 6px solid var(--c); }
+  .rank.neth { --c: #f0a83c; } .rank.void { --c: #4fd8e6; }
+  .rank h2 { font: 700 1.9rem/1 "Pixelify Sans", sans-serif; color: var(--c); margin: 0 0 10px; }
+  .rank .price { margin: 0 0 6px; color: var(--muted); } .rank .price b { color: var(--bone); font-size: 1.5rem; }
+  .rank .who { margin: 0 0 14px; color: var(--bone); }
+  .rank ul { margin: 0 0 20px; padding-left: 18px; display: grid; gap: 7px; color: var(--muted); } .rank li b { color: var(--bone); }
+  .rank .btn { margin-top: auto; text-align: center; justify-content: center; }
+  .also, .plain { color: var(--muted); max-width: 75ch; } .also { margin: 20px 0 0; }
+  @media (max-width: 820px) { .ranks { grid-template-columns: 1fr; } }
+</style>
